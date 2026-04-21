@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:console.groq.com)",
+      "WebSearch",
+      "Read(//Users/faraz/Library/Application Support/final/**)",
+      "Bash(python3.12 -c ' *)"
+    ]
+  }
+}

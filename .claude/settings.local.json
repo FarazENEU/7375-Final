@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.crewai.com)",
+      "Bash(python3.12 -c \"from crew import crew; print\\('Crew loaded OK'\\); print\\('Memory type:', type\\(crew._memory\\).__name__\\)\")",
+      "Bash(python3.12 -c \"from agents import llm; print\\('llm imported:', llm.model\\)\")",
+      "Bash(python3.12 -c ' *)",
+      "Bash(pip3.12 install *)"
+    ]
+  }
+}
